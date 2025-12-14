@@ -1,73 +1,82 @@
-# Welcome to your Lovable project
+Project Flow
 
-## Project info
+Project Flow is a real time project management tool designed to help teams track, manage, and collaborate on projects efficiently. It provides a clean interface for monitoring progress, assigning tasks, and staying aligned as work evolves.
 
-**URL**: https://lovable.dev/projects/c8403d57-9200-4ee8-b00a-66b6d39157cd
+Features
 
-## How can I edit this code?
+Real time project tracking and updates
 
-There are several ways of editing your application.
+Task creation, assignment, and status management
 
-**Use Lovable**
+Clean and responsive user interface
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/c8403d57-9200-4ee8-b00a-66b6d39157cd) and start prompting.
+Fast development and build performance
 
-Changes made via Lovable will be committed automatically to this repo.
+Project Setup
+Prerequisites
 
-**Use your preferred IDE**
+Make sure you have the following installed:
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Node.js
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+npm
 
-Follow these steps:
+Git
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
+You can install Node.js using nvm if preferred:
+https://github.com/nvm-sh/nvm#installing-and-updating
+
+Getting Started Locally
+# Clone the repository
 git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+# Navigate into the project directory
+cd project-flow
 
-# Step 3: Install the necessary dependencies.
-npm i
+# Install dependencies
+npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start the development server
 npm run dev
-```
 
-**Edit a file directly in GitHub**
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Open the local URL shown in your terminal to view the app in your browser.
 
-**Use GitHub Codespaces**
+Editing the Code
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Use any IDE or code editor such as VS Code.
 
-## What technologies are used for this project?
+git add .
+git commit -m "Describe your changes"
+git push
 
-This project is built with:
+Technologies Used
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Vite
 
-## How can I deploy this project?
+TypeScript
 
-Simply open [Lovable](https://lovable.dev/projects/c8403d57-9200-4ee8-b00a-66b6d39157cd) and click on Share -> Publish.
+React
 
-## Can I connect a custom domain to my Lovable project?
+shadcn/ui
 
-Yes, you can!
+Tailwind CSS
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Deployment
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Project Flow can be deployed on platforms that support Vite and React, including:
+
+Vercel
+
+Netlify
+
+Cloudflare Pages
+
+Build command:
+
+npm run build
+
+
+Output directory:
+
+dist

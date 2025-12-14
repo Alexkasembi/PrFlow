@@ -1,5 +1,7 @@
 {
   "compilerOptions": {
-    "lib": ["deno.window"]
+    "lib": [
+      "deno.window"
+    ]
   }
 }
