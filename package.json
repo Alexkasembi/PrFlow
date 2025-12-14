@@ -1,10 +1,20 @@
 {
+  "name": "project-flow",
+  "version": "1.0.0",
+  "private": true,
   "dependencies": {
     "@tanstack/react-query": "^5.90.12",
-    "git": "^0.1.5",
+    "lucide-react": "^0.561.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
     "react-router-dom": "^7.10.1",
     "supabase": "^2.67.1",
     "tailwindcss": "^4.1.18",
     "vite": "^7.2.7"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   }
 }
